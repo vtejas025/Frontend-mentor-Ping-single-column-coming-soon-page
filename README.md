@@ -4,8 +4,8 @@ This is a solution to the [Ping coming soon page challenge on Frontend Mentor](h
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: https://www.frontendmentor.io/solutions/ping-single-column-coming-soon-page-cIfwHFr-rK
+- Live Site URL: https://vtejas025.github.io/Frontend-mentor-Ping-single-column-coming-soon-page/
 
 ## Author
 
